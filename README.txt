@@ -1,5 +1,5 @@
 EXPLAINABLE FRAUD DETECTION FOR DIGITAL PAYMENTS
-Banking / FinTech project combining Machine Learning, Deep Learning and GenAI
+Banking/FinTech project combining Machine Learning, Deep Learning and GenAI
 
 Student: Nikhil Das
 Guide: Anju Ma'am
