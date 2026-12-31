@@ -1,0 +1,7 @@
+data
+models
+figures
+notebooks
+*.ipynb
+.ipynb_checkpoints
+__pycache__

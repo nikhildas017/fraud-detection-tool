@@ -1,0 +1,140 @@
+{
+ "fraud caught": {
+  "evidence": {
+   "transaction_id": 3525037,
+   "score": 0.79,
+   "flagged": "True",
+   "facts": {
+    "Amount": 6.52,
+    "Product type": "C",
+    "Card network": "visa",
+    "Card type": "debit",
+    "Purchaser email domain": "gmail.com",
+    "Hour of day": 0
+   },
+   "raising": [
+    {
+     "name": "Recipient email domain",
+     "value": "gmail.com",
+     "impact": 0.33
+    }
+   ],
+   "lowering": [
+    {
+     "name": "Device",
+     "value": "SM-G900M Build/LRX21T",
+     "impact": 2.2
+    }
+   ],
+   "anon_up": 7,
+   "anon_down": 1
+  },
+  "report": "Summary: This transaction has a fraud score of 0.79 and was flagged for review.\nWhy: The transaction raises risk due to a slightly elevated recipient email domain (gmail.com) and a flagged purchaser email domain (gmail.com). The transaction lowers risk due to a strongly identified device (SM-G900M Build/LRX21T).\nSuggested action: Review this transaction manually.\nAnonymous signals: 7 raised the risk and 1 lowered it (their meaning is not known).",
+  "mentions_anonymous": false,
+  "flag_wording_ok": true,
+  "numbers_not_in_evidence": [],
+  "anonymous_names_used": []
+ },
+ "false alarm": {
+  "evidence": {
+   "transaction_id": 3483186,
+   "score": 0.4,
+   "flagged": "True",
+   "facts": {
+    "Amount": 38.85,
+    "Product type": "C",
+    "Card network": "mastercard",
+    "Card type": "credit",
+    "Purchaser email domain": "gmail.com",
+    "Hour of day": 2
+   },
+   "raising": [
+    {
+     "name": "Browser",
+     "value": "chrome generic",
+     "impact": 0.71
+    },
+    {
+     "name": "Card type (debit or credit)",
+     "value": "credit",
+     "impact": 0.5
+    },
+    {
+     "name": "Recipient email domain",
+     "value": "gmail.com",
+     "impact": 0.38
+    },
+    {
+     "name": "Purchaser email domain",
+     "value": "gmail.com",
+     "impact": 0.24
+    },
+    {
+     "name": "Card's earlier transaction count",
+     "value": 725.0,
+     "impact": 0.21
+    }
+   ],
+   "lowering": [
+    {
+     "name": "Transaction amount",
+     "value": 38.85,
+     "impact": 0.35
+    }
+   ],
+   "anon_up": 4,
+   "anon_down": 0
+  },
+  "report": "Summary: This transaction has a fraud score of 0.4 and was flagged for review.\nWhy: The transaction raises risk due to browser: chrome generic, card type: credit, recipient email domain: gmail.com, and purchaser email domain: gmail.com. The transaction lowers risk due to transaction amount: 38.85.\nSuggested action: Review this transaction manually.\nAnonymous signals: 4 raised the risk and 0 lowered it (their meaning is not known).",
+  "mentions_anonymous": false,
+  "flag_wording_ok": true,
+  "numbers_not_in_evidence": [],
+  "anonymous_names_used": []
+ },
+ "fraud missed": {
+  "evidence": {
+   "transaction_id": 3485016,
+   "score": 0.01,
+   "flagged": "False",
+   "facts": {
+    "Amount": 26.19,
+    "Product type": "C",
+    "Card network": "visa",
+    "Card type": "credit",
+    "Purchaser email domain": "hotmail.com",
+    "Hour of day": 23
+   },
+   "raising": [
+    {
+     "name": "Card type (debit or credit)",
+     "value": "credit",
+     "impact": 0.29
+    }
+   ],
+   "lowering": [
+    {
+     "name": "Transaction amount",
+     "value": 26.19,
+     "impact": 0.52
+    },
+    {
+     "name": "Distance 2",
+     "value": 809.0,
+     "impact": 0.38
+    },
+    {
+     "name": "Browser",
+     "value": "firefox 58.0",
+     "impact": 0.28
+    }
+   ],
+   "anon_up": 3,
+   "anon_down": 3
+  },
+  "report": "Summary: This transaction has a fraud score of 0.01 and was not flagged for review.\n\nWhy: The transaction raises risk due to the card type being credit (slightly). The transaction lowers risk due to the transaction amount being 26.19 (moderately) and the distance 2 being 809.0 (slightly). The browser being firefox 58.0 (slightly) also lowers risk.\n\nSuggested action: No action needed.\nAnonymous signals: 3 raised the risk and 3 lowered it (their meaning is not known).",
+  "mentions_anonymous": false,
+  "flag_wording_ok": true,
+  "numbers_not_in_evidence": [],
+  "anonymous_names_used": []
+ }
+}

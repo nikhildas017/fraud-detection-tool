@@ -1,0 +1,386 @@
+model,group,transaction_id,passed,problems,seconds,report
+llama3.2,fraud caught,3539074,False,signal,25.2,"Summary: This transaction has a fraud score of 0.99 and was flagged for review.
+Why: The transaction raises risk due to Card type (credit), Purchaser email domain (hotmail.com), and Hour of day (20). The transaction lowers risk due to Purchaser email domain (hotmail.com).
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3565745,True,,9.9,"Summary: This transaction has a fraud score of 1.0 and was flagged for review.
+
+Why: None of the signals raise the risk, but none of the signals lower the risk either.
+
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3554895,True,,11.2,"Summary: This transaction has a fraud score of 0.96 and was flagged for review.
+
+Why: The device SM-J700M Build/MMB29K slightly raises the risk, and the recipient email domain gmail.com slightly lowers the risk.
+
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3560239,True,,9.7,"Summary: This transaction has a fraud score of 0.98 and was flagged for review.
+Why: The transaction raises risk due to Card type (credit), and lowers risk due to none.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3534198,True,,10.7,"Summary: This transaction has a fraud score of 0.95 and was flagged for review.
+Why: The transaction raises risk due to the Recipient email domain: gmail.com (moderately). 
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3495379,True,,12.3,"Summary: This transaction has a fraud score of 0.9 and was flagged for review.
+Why: The transaction was flagged due to the strongly raised risk signals of Screen resolution: 2220x1080, Operating system: Linux, and Browser: chrome generic. 
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3572125,True,,17.8,"Summary: This transaction has a fraud score of 0.97 and was flagged for review.
+Why: The transaction is flagged due to the device Z835 Build/NMF26V (strongly), screen resolution 855x480 (strongly), transaction amount 275.0 (moderately), and recipient email domain gmail.com (moderately). The signals that lower the risk are the product type R (slightly).
+Suggested action: Review this transaction manually.
+Anonymous signals: 4 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3464831,False,signal,14.0,"Summary: This transaction has a fraud score of 0.96 and was flagged for review.
+Why: The device RNE-L03 Build/HUAWEIRNE-L03 raises the risk, the recipient email domain gmail.com raises the risk, and the card type credit slightly raises the risk. The browser chrome 65.0 for android lowers the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3488403,True,,11.7,"Summary: This transaction has a fraud score of 1.0 and was flagged for review.
+Why: The transaction was flagged due to a browser signal of ""opera generic"" (strongly), which raises the risk. 
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,fraud caught,3545294,False,signal,15.3,"Summary: This transaction has a fraud score of 0.45 and was flagged for review.
+Why: The transaction amount, screen resolution, recipient email domain, and card type (credit) all raise the risk. The operating system, product type, and browser (mobile safari 11.0) lower the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 3 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,false alarm,3516637,True,,13.8,"Summary: This transaction has a fraud score of 0.61 and was flagged for review.
+Why: The transaction raises risk due to Card type (credit), Transaction amount, and Hour of day, and slightly due to Purchaser email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 6 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,false alarm,3556045,True,,11.7,"Summary: This transaction has a fraud score of 0.22 and was flagged for review.
+Why: The transaction raises risk due to the card's average earlier amount: 370.48 and the card type: credit. The transaction lowers risk due to none.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2,false alarm,3497469,True,,12.2,"Summary: This transaction has a fraud score of 0.47 and was flagged for review.
+Why: The card's earlier transaction count of 8553.0 slightly raises the risk, and the browser of chrome generic slightly lowers the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2,false alarm,3491673,True,,14.8,"Summary: This transaction has a fraud score of 0.28 and was flagged for review.
+Why: The transaction raises risk due to screen resolution: 1280x720, browser: chrome generic, operating system: Android, and recipient email domain: gmail.com. The transaction lowers risk due to distance 2: 105.0.
+Suggested action: Review this transaction manually.
+Anonymous signals: 2 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2,false alarm,3576351,False,signal,19.0,"Summary: This transaction has a fraud score of 0.34 and was flagged for review.
+Why: The device SM-J727T1 Build/NRD90M raises the risk strongly, while the operating system Android 7.0 lowers the risk moderately. The card type credit raises the risk slightly, while the amount compared with the card's usual amount 0.24 lowers the risk slightly. The screen resolution 1280x720 also raises the risk moderately. The browser chrome 66.0 for android lowers the risk slightly.
+Suggested action: Review this transaction manually.
+Anonymous signals: 3 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,false alarm,3515713,False,signal,11.4,"Summary: This transaction has a fraud score of 0.32 and was flagged for review.
+Why: The transaction raises risk due to Distance 1: 7.0, and lowers risk due to Distance 1: 7.0.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2,false alarm,3502044,True,,16.5,"Summary: This transaction has a fraud score of 0.23 and was flagged for review.
+Why: The transaction raises risk due to a recipient email domain of gmail.com (slightly), a transaction amount of 600.0 (slightly), and an amount compared with the card's usual amount of 2.18 (slightly). The transaction lowers risk due to a product type of R (moderately).
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2,false alarm,3493938,True,,13.0,"Summary: This transaction has a fraud score of 0.3 and was flagged for review.
+Why: The transaction raises risk due to a slightly suspicious purchaser email domain (gmail.com) and a slightly elevated card's earlier transaction count (323.0).
+The transaction lowers risk due to no signals that mitigate the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,false alarm,3518330,True,,14.0,"Summary: This transaction has a fraud score of 0.42 and was flagged for review.
+Why: The transaction raises risk due to the browser (mobile safari 11.0), recipient email domain (gmail.com), card type (credit), and purchaser email domain (gmail.com). These signals slightly increase the risk. There are no signals that lower the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 4 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2,false alarm,3545968,False,signal,13.3,"Summary: This transaction has a fraud score of 0.27 and was flagged for review.
+Why: The hour of day (7.0) and recipient email domain (gmail.com) slightly raise the risk, while the device (Moto X Play Build/NPD26.48-24-1) strongly lowers the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2,not flagged,3472963,True,,15.3,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+
+Why: The signals that raise the risk are: none. The signals that lower the risk are: Distance 1: 11.0 (slightly), Card's average earlier amount: 99.97 (slightly), and Card type (debit or credit): debit (slightly).
+
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2,not flagged,3531663,False,signal,12.6,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+
+Why: The hour of day: 9.0 (moderately) raises the risk, while the transaction amount: 25.95 (moderately) lowers the risk.
+
+Suggested action: No action needed.
+Anonymous signals: 1 raised the risk and 7 lowered it (their meaning is not known)."
+llama3.2,not flagged,3464628,True,,14.2,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+
+Why: The transaction raises risk due to the card's earlier transaction count (slightly), purchaser email domain (gmail.com, slightly), and card's average earlier amount (slightly), and transaction amount (slightly). The transaction lowers risk due to none.
+
+Suggested action: No action needed.
+Anonymous signals: 4 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2,not flagged,3560648,True,,12.6,"Summary: This transaction has a fraud score of 0.01 and was not flagged for review.
+
+Why: The transaction amount of 2079.95 raises the risk slightly, and the purchaser email domain of gmail.com raises the risk slightly. The card type of debit lowers the risk slightly.
+
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2,not flagged,3514392,True,,13.1,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+
+Why: The transaction raises risk due to Card type (credit), Card's average earlier amount (slightly), Purchaser email domain (missing), and Distance 1 (missing). The transaction lowers risk due to none.
+
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2,not flagged,3478302,True,,16.8,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+
+Why: The transaction amount of 280.0 is raised by the signal of the same amount compared with the card's usual amount (2.06), the hour of day (11.0), and the purchaser's email domain (gmail.com). The card type (debit) lowers the risk by being slightly debit.
+
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2,not flagged,3484810,False,signal,11.3,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+
+Why: No signals raise the risk, but Transaction amount: 23.95 (slightly) lowers the risk.
+
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 7 lowered it (their meaning is not known)."
+llama3.2,not flagged,3576213,True,,13.5,"Summary: This transaction has a fraud score of 0.04 and was not flagged for review.
+
+Why: The purchaser's email domain: gmail.com slightly raises the risk. The card type: debit slightly lowers the risk. The card's average earlier amount: 50.3 slightly lowers the risk.
+
+Suggested action: No action needed.
+Anonymous signals: 5 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2,not flagged,3499674,False,signal,14.1,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+
+Why: The card's earlier transaction count (slightly) and card's average earlier amount (slightly) raise the risk, while the distance 1 (slightly) and transaction amount (slightly) lower the risk.
+
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2,not flagged,3559154,True,,10.7,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+
+Why: The purchaser email domain outlook.com moderately raises the risk. No signals lower the risk.
+
+Suggested action: No action needed.
+Anonymous signals: 7 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3539074,True,,18.4,"Summary: This transaction has a fraud score of 0.99 and was flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, slightly). Lowering the risk: Purchaser email domain (hotmail.com, slightly). The transaction has a slightly higher risk due to a credit card, but slightly lowers risk with a Hotmail.com email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3565745,True,,4.6,"Summary: This transaction has a fraud score of 1.0 and was flagged for review.
+Why: Raising the risk: none. Lowering the risk: none. The transaction has a moderate risk profile, with no significant indicators raising or lowering the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3554895,False,signal,4.6,"Summary: This transaction has a fraud score of 0.96 and was flagged for review.
+Why: Raising the risk: Device (SM-J700M Build/MMB29K, slightly); Recipient email domain (gmail.com, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to a suspicious device and recipient email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3560239,True,,4.0,"Summary: This transaction has a fraud score of 0.98 and was flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to its credit card type.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3534198,True,,4.6,"Summary: This transaction has a fraud score of 0.95 and was flagged for review.
+Why: Raising the risk: Recipient email domain (gmail.com, moderately). Lowering the risk: none. The transaction has a moderately high risk due to the recipient's email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3495379,False,signal,5.0,"Summary: This transaction has a fraud score of 0.9 and was flagged for review.
+Why: Raising the risk: Screen resolution (2220x1080, strongly); Operating system (Linux, moderately); Browser (chrome generic, moderately). Lowering the risk: none. The transaction is associated with a moderately strong Linux operating system and a moderately strong Chrome browser.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3572125,False,signal,6.9,"Summary: This transaction has a fraud score of 0.97 and was flagged for review.
+Why: Raising the risk: Device (Z835 Build/NMF26V, strongly); Screen resolution (855x480, strongly); Transaction amount (275.0, moderately); Recipient email domain (gmail.com, moderately); Amount compared with the card's usual amount (2.25, slightly). Lowering the risk: Product type (R, slightly). The transaction has a strong risk signal due to a suspicious device and screen resolution, but is slightly mitigated by a product type.
+Suggested action: Review this transaction manually.
+Anonymous signals: 4 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3464831,False,signal,5.8,"Summary: This transaction has a fraud score of 0.96 and was flagged for review.
+Why: Raising the risk: Device (RNE-L03 Build/HUAWEIRNE-L03, moderately); Recipient email domain (gmail.com, slightly); Card type (debit or credit) (credit, slightly). Lowering the risk: Browser (chrome 65.0 for android, moderately). The transaction is moderately riskier due to a credit card, a moderately risky device, and a slightly risky recipient email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3488403,False,signal,3.9,"Summary: This transaction has a fraud score of 1.0 and was flagged for review.
+Why: Raising the risk: Browser (opera generic, strongly). Lowering the risk: none. The transaction is associated with a strongly suspicious browser type.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,fraud caught,3545294,True,,5.9,"Summary: This transaction has a fraud score of 0.45 and was flagged for review.
+Why: Raising the risk: Transaction amount (300.0, strongly); Screen resolution (2208x1242, moderately); Recipient email domain (gmail.com, moderately); Browser (mobile safari 11.0, slightly); Card type (debit or credit) (credit, slightly). Lowering the risk: Operating system (iOS 11.3.0, strongly); Product type (R, slightly). The transaction has a strong risk due to a large amount, but is partially mitigated by an iOS operating system.
+Suggested action: Review this transaction manually.
+Anonymous signals: 3 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3516637,True,,5.6,"Summary: This transaction has a fraud score of 0.61 and was flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, moderately); Transaction amount (445.0, moderately); Hour of day (10.0, moderately); Purchaser email domain (missing, slightly). Lowering the risk: none. The transaction is moderately risky due to a missing email domain and a debit card, with a moderately large amount and late hour.
+Suggested action: Review this transaction manually.
+Anonymous signals: 6 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3556045,True,,4.2,"Summary: This transaction has a fraud score of 0.22 and was flagged for review.
+Why: Raising the risk: Card's average earlier amount (370.48, moderately); Card type (debit or credit) (credit, moderately). Lowering the risk: none. The transaction involves a credit card with a moderately high average earlier amount.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3497469,False,signal,5.1,"Summary: This transaction has a fraud score of 0.47 and was flagged for review.
+Why: Raising the risk: Card's earlier transaction count (8553.0, slightly); Browser (chrome generic, slightly). Lowering the risk: none. The transaction is associated with a slightly higher risk due to the card's earlier transaction count and a slightly generic browser.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3491673,False,signal,7.1,"Summary: This transaction has a fraud score of 0.28 and was flagged for review.
+Why: Raising the risk: Screen resolution (1280x720, moderately); Browser (chrome generic, moderately); Operating system (Android, moderately); Recipient email domain (gmail.com, moderately); Purchaser email domain (missing, slightly). Lowering the risk: Distance 2 (105.0, slightly). The transaction has moderately high risk due to screen resolution, browser, operating system, and recipient email domain, but is slightly lower due to distance.
+Suggested action: Review this transaction manually.
+Anonymous signals: 2 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3576351,False,signal,6.1,"Summary: This transaction has a fraud score of 0.34 and was flagged for review.
+Why: Raising the risk: Device (SM-J727T1 Build/NRD90M, strongly); Screen resolution (1280x720, moderately); Card type (debit or credit) (credit, slightly); Recipient email domain (gmail.com, slightly). Lowering the risk: Operating system (Android 7.0, moderately); Browser (chrome 66.0 for android, slightly); Amount compared with the card's usual amount (0.24, slightly). The transaction has a slightly raised risk due to a strong device and slightly unusual card type and recipient email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 3 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3515713,True,,4.8,"Summary: This transaction has a fraud score of 0.32 and was flagged for review.
+Why: Raising the risk: none. Lowering the risk: Distance 1 (7.0, moderately). The transaction has a moderate risk reduction due to a significant distance between the sender and receiver.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3502044,True,,7.5,"Summary: This transaction has a fraud score of 0.23 and was flagged for review.
+Why: Raising the risk: Recipient email domain (gmail.com, slightly); Transaction amount (600.0, slightly); Amount compared with the card's usual amount (2.18, slightly). Lowering the risk: Product type (R, moderately). The transaction has slightly higher risk due to the recipient's email domain, slightly higher amount, and slightly higher amount compared to usual, but product type is moderately lower risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3493938,True,,5.3,"Summary: This transaction has a fraud score of 0.3 and was flagged for review.
+Why: Raising the risk: Purchaser email domain (gmail.com, slightly); Card's earlier transaction count (323.0, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to the purchaser's email domain and a slightly higher card transaction count.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3518330,False,signal,5.7,"Summary: This transaction has a fraud score of 0.42 and was flagged for review.
+Why: Raising the risk: Browser (mobile safari 11.0, moderately); Recipient email domain (gmail.com, slightly); Card type (debit or credit) (credit, slightly); Purchaser email domain (gmail.com, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to browser, recipient email domain, card type, and purchaser email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 4 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,false alarm,3545968,True,,6.0,"Summary: This transaction has a fraud score of 0.27 and was flagged for review.
+Why: Raising the risk: Hour of day (7.0, slightly); Recipient email domain (gmail.com, slightly). Lowering the risk: Device (Moto X Play Build/NPD26.48-24-1, strongly). The transaction is riskier due to the late hour and recipient's Gmail domain, but is strongly mitigated by the Moto X Play device.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3472963,True,,7.6,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: none. Lowering the risk: Distance 1 (11.0, slightly); Card's average earlier amount (99.97, slightly); Card type (debit or credit) (debit, slightly). The transaction has slightly lower risk due to a debit card, a slightly smaller amount, and a slightly shorter distance from the card's earlier usage.
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3531663,True,,5.5,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: Hour of day (9.0, moderately). Lowering the risk: Transaction amount (25.95, moderately). The transaction is riskier at 9am and safer with a larger amount.
+Suggested action: No action needed.
+Anonymous signals: 1 raised the risk and 7 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3464628,False,signal,6.8,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Card's earlier transaction count (4603.0, slightly); Purchaser email domain (gmail.com, slightly); Card's average earlier amount (143.35, slightly); Transaction amount (167.0, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to the card's earlier transaction count, purchaser email domain, and average earlier amount.
+Suggested action: No action needed.
+Anonymous signals: 4 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3560648,True,,6.1,"Summary: This transaction has a fraud score of 0.01 and was not flagged for review.
+Why: Raising the risk: Transaction amount (2079.95, moderately); Purchaser email domain (gmail.com, slightly). Lowering the risk: Card type (debit or credit) (debit, slightly). The transaction has a slightly higher risk due to a large amount and a less secure email domain, but is slightly mitigated by a debit card.
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3514392,True,,6.6,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, moderately); Card's average earlier amount (133.63, slightly); Purchaser email domain (missing, slightly); Distance 1 (missing, slightly). Lowering the risk: none. The transaction has a slightly raised risk due to missing information on card type, email domain, and distance.
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3478302,True,,6.4,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Transaction amount (280.0, moderately); Hour of day (11.0, slightly); Amount compared with the card's usual amount (2.06, slightly); Purchaser email domain (gmail.com, slightly). Lowering the risk: Card type (debit or credit) (debit, slightly). The transaction has a slightly higher risk due to a large amount and unusual purchase, but is slightly mitigated by a debit card.
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3484810,True,,4.3,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: none. Lowering the risk: Transaction amount (23.95, slightly). The transaction amount is slightly lower than the threshold, slightly reducing the risk.
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 7 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3576213,True,,6.0,"Summary: This transaction has a fraud score of 0.04 and was not flagged for review.
+Why: Raising the risk: Purchaser email domain (gmail.com, slightly). Lowering the risk: Card type (debit or credit) (debit, slightly); Card's average earlier amount (50.3, slightly). The transaction has a slightly higher risk due to a Gmail.com email domain, but a debit card reduces the risk slightly.
+Suggested action: No action needed.
+Anonymous signals: 5 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3499674,True,,6.7,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: Card's earlier transaction count (409.0, slightly); Card's average earlier amount (130.49, slightly). Lowering the risk: Distance 1 (6.0, slightly); Transaction amount (39.0, slightly). The transaction has a slightly higher risk due to the card's earlier activity, but is slightly lower risk than average transaction amounts.
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2 + code Why,not flagged,3559154,True,,4.5,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Purchaser email domain (outlook.com, moderately). Lowering the risk: none. The transaction is moderately riskier due to the purchaser's email domain.
+Suggested action: No action needed.
+Anonymous signals: 7 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3539074,True,,18.4,"Summary: This transaction has a fraud score of 0.99 and was flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, slightly). Lowering the risk: Purchaser email domain (hotmail.com, slightly). The transaction has a slightly higher risk due to a credit card, but slightly lowers risk with a Hotmail.com email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3565745,True,,4.6,"Summary: This transaction has a fraud score of 1.0 and was flagged for review.
+Why: Raising the risk: none. Lowering the risk: none. The transaction has a moderate risk profile, with no significant indicators raising or lowering the risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3554895,True,,4.6,"Summary: This transaction has a fraud score of 0.96 and was flagged for review.
+Why: Raising the risk: Device (SM-J700M Build/MMB29K, slightly); Recipient email domain (gmail.com, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to a suspicious device and recipient email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3560239,True,,4.0,"Summary: This transaction has a fraud score of 0.98 and was flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to its credit card type.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3534198,True,,4.6,"Summary: This transaction has a fraud score of 0.95 and was flagged for review.
+Why: Raising the risk: Recipient email domain (gmail.com, moderately). Lowering the risk: none. The transaction has a moderately high risk due to the recipient's email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3495379,True,,5.0,"Summary: This transaction has a fraud score of 0.9 and was flagged for review.
+Why: Raising the risk: Screen resolution (2220x1080, strongly); Operating system (Linux, moderately); Browser (chrome generic, moderately). Lowering the risk: none. The transaction is associated with a moderately strong Linux operating system and a moderately strong Chrome browser.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3572125,False,signal,6.9,"Summary: This transaction has a fraud score of 0.97 and was flagged for review.
+Why: Raising the risk: Device (Z835 Build/NMF26V, strongly); Screen resolution (855x480, strongly); Transaction amount (275.0, moderately); Recipient email domain (gmail.com, moderately); Amount compared with the card's usual amount (2.25, slightly). Lowering the risk: Product type (R, slightly). The transaction has a strong risk signal due to a suspicious device and screen resolution, but is slightly mitigated by a product type.
+Suggested action: Review this transaction manually.
+Anonymous signals: 4 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3464831,True,,5.8,"Summary: This transaction has a fraud score of 0.96 and was flagged for review.
+Why: Raising the risk: Device (RNE-L03 Build/HUAWEIRNE-L03, moderately); Recipient email domain (gmail.com, slightly); Card type (debit or credit) (credit, slightly). Lowering the risk: Browser (chrome 65.0 for android, moderately). The transaction is moderately riskier due to a credit card, a moderately risky device, and a slightly risky recipient email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3488403,True,,3.9,"Summary: This transaction has a fraud score of 1.0 and was flagged for review.
+Why: Raising the risk: Browser (opera generic, strongly). Lowering the risk: none. The transaction is associated with a strongly suspicious browser type.
+Suggested action: Review this transaction manually.
+Anonymous signals: 9 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),fraud caught,3545294,True,,5.9,"Summary: This transaction has a fraud score of 0.45 and was flagged for review.
+Why: Raising the risk: Transaction amount (300.0, strongly); Screen resolution (2208x1242, moderately); Recipient email domain (gmail.com, moderately); Browser (mobile safari 11.0, slightly); Card type (debit or credit) (credit, slightly). Lowering the risk: Operating system (iOS 11.3.0, strongly); Product type (R, slightly). The transaction has a strong risk due to a large amount, but is partially mitigated by an iOS operating system.
+Suggested action: Review this transaction manually.
+Anonymous signals: 3 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3516637,True,,5.6,"Summary: This transaction has a fraud score of 0.61 and was flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, moderately); Transaction amount (445.0, moderately); Hour of day (10.0, moderately); Purchaser email domain (missing, slightly). Lowering the risk: none. The transaction is moderately risky due to a missing email domain and a debit card, with a moderately large amount and late hour.
+Suggested action: Review this transaction manually.
+Anonymous signals: 6 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3556045,True,,4.2,"Summary: This transaction has a fraud score of 0.22 and was flagged for review.
+Why: Raising the risk: Card's average earlier amount (370.48, moderately); Card type (debit or credit) (credit, moderately). Lowering the risk: none. The transaction involves a credit card with a moderately high average earlier amount.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3497469,True,,5.1,"Summary: This transaction has a fraud score of 0.47 and was flagged for review.
+Why: Raising the risk: Card's earlier transaction count (8553.0, slightly); Browser (chrome generic, slightly). Lowering the risk: none. The transaction is associated with a slightly higher risk due to the card's earlier transaction count and a slightly generic browser.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3491673,False,signal,7.1,"Summary: This transaction has a fraud score of 0.28 and was flagged for review.
+Why: Raising the risk: Screen resolution (1280x720, moderately); Browser (chrome generic, moderately); Operating system (Android, moderately); Recipient email domain (gmail.com, moderately); Purchaser email domain (missing, slightly). Lowering the risk: Distance 2 (105.0, slightly). The transaction has moderately high risk due to screen resolution, browser, operating system, and recipient email domain, but is slightly lower due to distance.
+Suggested action: Review this transaction manually.
+Anonymous signals: 2 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3576351,True,,6.1,"Summary: This transaction has a fraud score of 0.34 and was flagged for review.
+Why: Raising the risk: Device (SM-J727T1 Build/NRD90M, strongly); Screen resolution (1280x720, moderately); Card type (debit or credit) (credit, slightly); Recipient email domain (gmail.com, slightly). Lowering the risk: Operating system (Android 7.0, moderately); Browser (chrome 66.0 for android, slightly); Amount compared with the card's usual amount (0.24, slightly). The transaction has a slightly raised risk due to a strong device and slightly unusual card type and recipient email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 3 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3515713,True,,4.8,"Summary: This transaction has a fraud score of 0.32 and was flagged for review.
+Why: Raising the risk: none. Lowering the risk: Distance 1 (7.0, moderately). The transaction has a moderate risk reduction due to a significant distance between the sender and receiver.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3502044,True,,7.5,"Summary: This transaction has a fraud score of 0.23 and was flagged for review.
+Why: Raising the risk: Recipient email domain (gmail.com, slightly); Transaction amount (600.0, slightly); Amount compared with the card's usual amount (2.18, slightly). Lowering the risk: Product type (R, moderately). The transaction has slightly higher risk due to the recipient's email domain, slightly higher amount, and slightly higher amount compared to usual, but product type is moderately lower risk.
+Suggested action: Review this transaction manually.
+Anonymous signals: 5 raised the risk and 1 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3493938,True,,5.3,"Summary: This transaction has a fraud score of 0.3 and was flagged for review.
+Why: Raising the risk: Purchaser email domain (gmail.com, slightly); Card's earlier transaction count (323.0, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to the purchaser's email domain and a slightly higher card transaction count.
+Suggested action: Review this transaction manually.
+Anonymous signals: 8 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3518330,True,,5.7,"Summary: This transaction has a fraud score of 0.42 and was flagged for review.
+Why: Raising the risk: Browser (mobile safari 11.0, moderately); Recipient email domain (gmail.com, slightly); Card type (debit or credit) (credit, slightly); Purchaser email domain (gmail.com, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to browser, recipient email domain, card type, and purchaser email domain.
+Suggested action: Review this transaction manually.
+Anonymous signals: 4 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),false alarm,3545968,True,,6.0,"Summary: This transaction has a fraud score of 0.27 and was flagged for review.
+Why: Raising the risk: Hour of day (7.0, slightly); Recipient email domain (gmail.com, slightly). Lowering the risk: Device (Moto X Play Build/NPD26.48-24-1, strongly). The transaction is riskier due to the late hour and recipient's Gmail domain, but is strongly mitigated by the Moto X Play device.
+Suggested action: Review this transaction manually.
+Anonymous signals: 7 raised the risk and 0 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3472963,True,,7.6,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: none. Lowering the risk: Distance 1 (11.0, slightly); Card's average earlier amount (99.97, slightly); Card type (debit or credit) (debit, slightly). The transaction has slightly lower risk due to a debit card, a slightly smaller amount, and a slightly shorter distance from the card's earlier usage.
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3531663,True,,5.5,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: Hour of day (9.0, moderately). Lowering the risk: Transaction amount (25.95, moderately). The transaction is riskier at 9am and safer with a larger amount.
+Suggested action: No action needed.
+Anonymous signals: 1 raised the risk and 7 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3464628,True,,6.8,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Card's earlier transaction count (4603.0, slightly); Purchaser email domain (gmail.com, slightly); Card's average earlier amount (143.35, slightly); Transaction amount (167.0, slightly). Lowering the risk: none. The transaction has a slightly higher risk due to the card's earlier transaction count, purchaser email domain, and average earlier amount.
+Suggested action: No action needed.
+Anonymous signals: 4 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3560648,True,,6.1,"Summary: This transaction has a fraud score of 0.01 and was not flagged for review.
+Why: Raising the risk: Transaction amount (2079.95, moderately); Purchaser email domain (gmail.com, slightly). Lowering the risk: Card type (debit or credit) (debit, slightly). The transaction has a slightly higher risk due to a large amount and a less secure email domain, but is slightly mitigated by a debit card.
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3514392,True,,6.6,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Card type (debit or credit) (credit, moderately); Card's average earlier amount (133.63, slightly); Purchaser email domain (missing, slightly); Distance 1 (missing, slightly). Lowering the risk: none. The transaction has a slightly raised risk due to missing information on card type, email domain, and distance.
+Suggested action: No action needed.
+Anonymous signals: 3 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3478302,True,,6.4,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Transaction amount (280.0, moderately); Hour of day (11.0, slightly); Amount compared with the card's usual amount (2.06, slightly); Purchaser email domain (gmail.com, slightly). Lowering the risk: Card type (debit or credit) (debit, slightly). The transaction has a slightly higher risk due to a large amount and unusual purchase, but is slightly mitigated by a debit card.
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 3 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3484810,True,,4.3,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: none. Lowering the risk: Transaction amount (23.95, slightly). The transaction amount is slightly lower than the threshold, slightly reducing the risk.
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 7 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3576213,True,,6.0,"Summary: This transaction has a fraud score of 0.04 and was not flagged for review.
+Why: Raising the risk: Purchaser email domain (gmail.com, slightly). Lowering the risk: Card type (debit or credit) (debit, slightly); Card's average earlier amount (50.3, slightly). The transaction has a slightly higher risk due to a Gmail.com email domain, but a debit card reduces the risk slightly.
+Suggested action: No action needed.
+Anonymous signals: 5 raised the risk and 2 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3499674,True,,6.7,"Summary: This transaction has a fraud score of 0.0 and was not flagged for review.
+Why: Raising the risk: Card's earlier transaction count (409.0, slightly); Card's average earlier amount (130.49, slightly). Lowering the risk: Distance 1 (6.0, slightly); Transaction amount (39.0, slightly). The transaction has a slightly higher risk due to the card's earlier activity, but is slightly lower risk than average transaction amounts.
+Suggested action: No action needed.
+Anonymous signals: 2 raised the risk and 4 lowered it (their meaning is not known)."
+llama3.2 + code Why (note checked),not flagged,3559154,True,,4.5,"Summary: This transaction has a fraud score of 0.02 and was not flagged for review.
+Why: Raising the risk: Purchaser email domain (outlook.com, moderately). Lowering the risk: none. The transaction is moderately riskier due to the purchaser's email domain.
+Suggested action: No action needed.
+Anonymous signals: 7 raised the risk and 2 lowered it (their meaning is not known)."

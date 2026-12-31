@@ -1,0 +1,125 @@
+{
+ "fraud caught": {
+  "transaction_id": 3525037,
+  "score": 0.7909,
+  "reasons": [
+   {
+    "feature": "DeviceInfo",
+    "name": "Device",
+    "value": "SM-G900M Build/LRX21T",
+    "direction": "lowers fraud risk",
+    "impact": 2.204
+   },
+   {
+    "feature": "C1",
+    "name": "Anonymous count feature C1",
+    "value": 54.0,
+    "direction": "raises fraud risk",
+    "impact": 1.642
+   },
+   {
+    "feature": "C13",
+    "name": "Anonymous count feature C13",
+    "value": 29.0,
+    "direction": "lowers fraud risk",
+    "impact": 0.807
+   },
+   {
+    "feature": "C11",
+    "name": "Anonymous count feature C11",
+    "value": 41.0,
+    "direction": "raises fraud risk",
+    "impact": 0.7
+   },
+   {
+    "feature": "C12",
+    "name": "Anonymous count feature C12",
+    "value": 41.0,
+    "direction": "raises fraud risk",
+    "impact": 0.67
+   }
+  ]
+ },
+ "false alarm": {
+  "transaction_id": 3483186,
+  "score": 0.4046,
+  "reasons": [
+   {
+    "feature": "C14",
+    "name": "Anonymous count feature C14",
+    "value": 0.0,
+    "direction": "raises fraud risk",
+    "impact": 1.293
+   },
+   {
+    "feature": "id_31",
+    "name": "Browser",
+    "value": "chrome generic",
+    "direction": "raises fraud risk",
+    "impact": 0.715
+   },
+   {
+    "feature": "C13",
+    "name": "Anonymous count feature C13",
+    "value": 0.0,
+    "direction": "raises fraud risk",
+    "impact": 0.611
+   },
+   {
+    "feature": "card6",
+    "name": "Card type (debit or credit)",
+    "value": "credit",
+    "direction": "raises fraud risk",
+    "impact": 0.503
+   },
+   {
+    "feature": "R_emaildomain",
+    "name": "Recipient email domain",
+    "value": "gmail.com",
+    "direction": "raises fraud risk",
+    "impact": 0.376
+   }
+  ]
+ },
+ "fraud missed": {
+  "transaction_id": 3485016,
+  "score": 0.0055,
+  "reasons": [
+   {
+    "feature": "card3",
+    "name": "Anonymised card code card3",
+    "value": 119.0,
+    "direction": "lowers fraud risk",
+    "impact": 0.539
+   },
+   {
+    "feature": "TransactionAmt",
+    "name": "Transaction amount",
+    "value": 26.191,
+    "direction": "lowers fraud risk",
+    "impact": 0.522
+   },
+   {
+    "feature": "C1",
+    "name": "Anonymous count feature C1",
+    "value": 2.0,
+    "direction": "lowers fraud risk",
+    "impact": 0.458
+   },
+   {
+    "feature": "C13",
+    "name": "Anonymous count feature C13",
+    "value": 1.0,
+    "direction": "raises fraud risk",
+    "impact": 0.424
+   },
+   {
+    "feature": "card2",
+    "name": "Anonymised card code card2",
+    "value": 555.0,
+    "direction": "lowers fraud risk",
+    "impact": 0.393
+   }
+  ]
+ }
+}

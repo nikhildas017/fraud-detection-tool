@@ -1,0 +1,1766 @@
+{
+ "TransactionAmt": {
+  "name": "Transaction amount",
+  "kind": "readable"
+ },
+ "ProductCD": {
+  "name": "Product type",
+  "kind": "readable"
+ },
+ "card1": {
+  "name": "Anonymised card code card1",
+  "kind": "anonymous"
+ },
+ "card2": {
+  "name": "Anonymised card code card2",
+  "kind": "anonymous"
+ },
+ "card3": {
+  "name": "Anonymised card code card3",
+  "kind": "anonymous"
+ },
+ "card4": {
+  "name": "Card network",
+  "kind": "readable"
+ },
+ "card5": {
+  "name": "Anonymised card code card5",
+  "kind": "anonymous"
+ },
+ "card6": {
+  "name": "Card type (debit or credit)",
+  "kind": "readable"
+ },
+ "addr1": {
+  "name": "Anonymised address code addr1",
+  "kind": "anonymous"
+ },
+ "addr2": {
+  "name": "Anonymised address code addr2",
+  "kind": "anonymous"
+ },
+ "dist1": {
+  "name": "Distance 1",
+  "kind": "readable"
+ },
+ "dist2": {
+  "name": "Distance 2",
+  "kind": "readable"
+ },
+ "P_emaildomain": {
+  "name": "Purchaser email domain",
+  "kind": "readable"
+ },
+ "R_emaildomain": {
+  "name": "Recipient email domain",
+  "kind": "readable"
+ },
+ "C1": {
+  "name": "Anonymous count feature C1",
+  "kind": "anonymous"
+ },
+ "C2": {
+  "name": "Anonymous count feature C2",
+  "kind": "anonymous"
+ },
+ "C3": {
+  "name": "Anonymous count feature C3",
+  "kind": "anonymous"
+ },
+ "C4": {
+  "name": "Anonymous count feature C4",
+  "kind": "anonymous"
+ },
+ "C5": {
+  "name": "Anonymous count feature C5",
+  "kind": "anonymous"
+ },
+ "C6": {
+  "name": "Anonymous count feature C6",
+  "kind": "anonymous"
+ },
+ "C7": {
+  "name": "Anonymous count feature C7",
+  "kind": "anonymous"
+ },
+ "C8": {
+  "name": "Anonymous count feature C8",
+  "kind": "anonymous"
+ },
+ "C9": {
+  "name": "Anonymous count feature C9",
+  "kind": "anonymous"
+ },
+ "C10": {
+  "name": "Anonymous count feature C10",
+  "kind": "anonymous"
+ },
+ "C11": {
+  "name": "Anonymous count feature C11",
+  "kind": "anonymous"
+ },
+ "C12": {
+  "name": "Anonymous count feature C12",
+  "kind": "anonymous"
+ },
+ "C13": {
+  "name": "Anonymous count feature C13",
+  "kind": "anonymous"
+ },
+ "C14": {
+  "name": "Anonymous count feature C14",
+  "kind": "anonymous"
+ },
+ "D1": {
+  "name": "Anonymous time-gap feature D1",
+  "kind": "anonymous"
+ },
+ "D2": {
+  "name": "Anonymous time-gap feature D2",
+  "kind": "anonymous"
+ },
+ "D3": {
+  "name": "Anonymous time-gap feature D3",
+  "kind": "anonymous"
+ },
+ "D4": {
+  "name": "Anonymous time-gap feature D4",
+  "kind": "anonymous"
+ },
+ "D5": {
+  "name": "Anonymous time-gap feature D5",
+  "kind": "anonymous"
+ },
+ "D6": {
+  "name": "Anonymous time-gap feature D6",
+  "kind": "anonymous"
+ },
+ "D7": {
+  "name": "Anonymous time-gap feature D7",
+  "kind": "anonymous"
+ },
+ "D8": {
+  "name": "Anonymous time-gap feature D8",
+  "kind": "anonymous"
+ },
+ "D9": {
+  "name": "Anonymous time-gap feature D9",
+  "kind": "anonymous"
+ },
+ "D10": {
+  "name": "Anonymous time-gap feature D10",
+  "kind": "anonymous"
+ },
+ "D11": {
+  "name": "Anonymous time-gap feature D11",
+  "kind": "anonymous"
+ },
+ "D12": {
+  "name": "Anonymous time-gap feature D12",
+  "kind": "anonymous"
+ },
+ "D13": {
+  "name": "Anonymous time-gap feature D13",
+  "kind": "anonymous"
+ },
+ "D14": {
+  "name": "Anonymous time-gap feature D14",
+  "kind": "anonymous"
+ },
+ "D15": {
+  "name": "Anonymous time-gap feature D15",
+  "kind": "anonymous"
+ },
+ "M1": {
+  "name": "Anonymous match flag M1",
+  "kind": "anonymous"
+ },
+ "M2": {
+  "name": "Anonymous match flag M2",
+  "kind": "anonymous"
+ },
+ "M3": {
+  "name": "Anonymous match flag M3",
+  "kind": "anonymous"
+ },
+ "M4": {
+  "name": "Anonymous match flag M4",
+  "kind": "anonymous"
+ },
+ "M5": {
+  "name": "Anonymous match flag M5",
+  "kind": "anonymous"
+ },
+ "M6": {
+  "name": "Anonymous match flag M6",
+  "kind": "anonymous"
+ },
+ "M7": {
+  "name": "Anonymous match flag M7",
+  "kind": "anonymous"
+ },
+ "M8": {
+  "name": "Anonymous match flag M8",
+  "kind": "anonymous"
+ },
+ "M9": {
+  "name": "Anonymous match flag M9",
+  "kind": "anonymous"
+ },
+ "V1": {
+  "name": "Anonymous Vesta feature V1",
+  "kind": "anonymous"
+ },
+ "V2": {
+  "name": "Anonymous Vesta feature V2",
+  "kind": "anonymous"
+ },
+ "V3": {
+  "name": "Anonymous Vesta feature V3",
+  "kind": "anonymous"
+ },
+ "V4": {
+  "name": "Anonymous Vesta feature V4",
+  "kind": "anonymous"
+ },
+ "V5": {
+  "name": "Anonymous Vesta feature V5",
+  "kind": "anonymous"
+ },
+ "V6": {
+  "name": "Anonymous Vesta feature V6",
+  "kind": "anonymous"
+ },
+ "V7": {
+  "name": "Anonymous Vesta feature V7",
+  "kind": "anonymous"
+ },
+ "V8": {
+  "name": "Anonymous Vesta feature V8",
+  "kind": "anonymous"
+ },
+ "V9": {
+  "name": "Anonymous Vesta feature V9",
+  "kind": "anonymous"
+ },
+ "V10": {
+  "name": "Anonymous Vesta feature V10",
+  "kind": "anonymous"
+ },
+ "V11": {
+  "name": "Anonymous Vesta feature V11",
+  "kind": "anonymous"
+ },
+ "V12": {
+  "name": "Anonymous Vesta feature V12",
+  "kind": "anonymous"
+ },
+ "V13": {
+  "name": "Anonymous Vesta feature V13",
+  "kind": "anonymous"
+ },
+ "V14": {
+  "name": "Anonymous Vesta feature V14",
+  "kind": "anonymous"
+ },
+ "V15": {
+  "name": "Anonymous Vesta feature V15",
+  "kind": "anonymous"
+ },
+ "V16": {
+  "name": "Anonymous Vesta feature V16",
+  "kind": "anonymous"
+ },
+ "V17": {
+  "name": "Anonymous Vesta feature V17",
+  "kind": "anonymous"
+ },
+ "V18": {
+  "name": "Anonymous Vesta feature V18",
+  "kind": "anonymous"
+ },
+ "V19": {
+  "name": "Anonymous Vesta feature V19",
+  "kind": "anonymous"
+ },
+ "V20": {
+  "name": "Anonymous Vesta feature V20",
+  "kind": "anonymous"
+ },
+ "V21": {
+  "name": "Anonymous Vesta feature V21",
+  "kind": "anonymous"
+ },
+ "V22": {
+  "name": "Anonymous Vesta feature V22",
+  "kind": "anonymous"
+ },
+ "V23": {
+  "name": "Anonymous Vesta feature V23",
+  "kind": "anonymous"
+ },
+ "V24": {
+  "name": "Anonymous Vesta feature V24",
+  "kind": "anonymous"
+ },
+ "V25": {
+  "name": "Anonymous Vesta feature V25",
+  "kind": "anonymous"
+ },
+ "V26": {
+  "name": "Anonymous Vesta feature V26",
+  "kind": "anonymous"
+ },
+ "V27": {
+  "name": "Anonymous Vesta feature V27",
+  "kind": "anonymous"
+ },
+ "V28": {
+  "name": "Anonymous Vesta feature V28",
+  "kind": "anonymous"
+ },
+ "V29": {
+  "name": "Anonymous Vesta feature V29",
+  "kind": "anonymous"
+ },
+ "V30": {
+  "name": "Anonymous Vesta feature V30",
+  "kind": "anonymous"
+ },
+ "V31": {
+  "name": "Anonymous Vesta feature V31",
+  "kind": "anonymous"
+ },
+ "V32": {
+  "name": "Anonymous Vesta feature V32",
+  "kind": "anonymous"
+ },
+ "V33": {
+  "name": "Anonymous Vesta feature V33",
+  "kind": "anonymous"
+ },
+ "V34": {
+  "name": "Anonymous Vesta feature V34",
+  "kind": "anonymous"
+ },
+ "V35": {
+  "name": "Anonymous Vesta feature V35",
+  "kind": "anonymous"
+ },
+ "V36": {
+  "name": "Anonymous Vesta feature V36",
+  "kind": "anonymous"
+ },
+ "V37": {
+  "name": "Anonymous Vesta feature V37",
+  "kind": "anonymous"
+ },
+ "V38": {
+  "name": "Anonymous Vesta feature V38",
+  "kind": "anonymous"
+ },
+ "V39": {
+  "name": "Anonymous Vesta feature V39",
+  "kind": "anonymous"
+ },
+ "V40": {
+  "name": "Anonymous Vesta feature V40",
+  "kind": "anonymous"
+ },
+ "V41": {
+  "name": "Anonymous Vesta feature V41",
+  "kind": "anonymous"
+ },
+ "V42": {
+  "name": "Anonymous Vesta feature V42",
+  "kind": "anonymous"
+ },
+ "V43": {
+  "name": "Anonymous Vesta feature V43",
+  "kind": "anonymous"
+ },
+ "V44": {
+  "name": "Anonymous Vesta feature V44",
+  "kind": "anonymous"
+ },
+ "V45": {
+  "name": "Anonymous Vesta feature V45",
+  "kind": "anonymous"
+ },
+ "V46": {
+  "name": "Anonymous Vesta feature V46",
+  "kind": "anonymous"
+ },
+ "V47": {
+  "name": "Anonymous Vesta feature V47",
+  "kind": "anonymous"
+ },
+ "V48": {
+  "name": "Anonymous Vesta feature V48",
+  "kind": "anonymous"
+ },
+ "V49": {
+  "name": "Anonymous Vesta feature V49",
+  "kind": "anonymous"
+ },
+ "V50": {
+  "name": "Anonymous Vesta feature V50",
+  "kind": "anonymous"
+ },
+ "V51": {
+  "name": "Anonymous Vesta feature V51",
+  "kind": "anonymous"
+ },
+ "V52": {
+  "name": "Anonymous Vesta feature V52",
+  "kind": "anonymous"
+ },
+ "V53": {
+  "name": "Anonymous Vesta feature V53",
+  "kind": "anonymous"
+ },
+ "V54": {
+  "name": "Anonymous Vesta feature V54",
+  "kind": "anonymous"
+ },
+ "V55": {
+  "name": "Anonymous Vesta feature V55",
+  "kind": "anonymous"
+ },
+ "V56": {
+  "name": "Anonymous Vesta feature V56",
+  "kind": "anonymous"
+ },
+ "V57": {
+  "name": "Anonymous Vesta feature V57",
+  "kind": "anonymous"
+ },
+ "V58": {
+  "name": "Anonymous Vesta feature V58",
+  "kind": "anonymous"
+ },
+ "V59": {
+  "name": "Anonymous Vesta feature V59",
+  "kind": "anonymous"
+ },
+ "V60": {
+  "name": "Anonymous Vesta feature V60",
+  "kind": "anonymous"
+ },
+ "V61": {
+  "name": "Anonymous Vesta feature V61",
+  "kind": "anonymous"
+ },
+ "V62": {
+  "name": "Anonymous Vesta feature V62",
+  "kind": "anonymous"
+ },
+ "V63": {
+  "name": "Anonymous Vesta feature V63",
+  "kind": "anonymous"
+ },
+ "V64": {
+  "name": "Anonymous Vesta feature V64",
+  "kind": "anonymous"
+ },
+ "V65": {
+  "name": "Anonymous Vesta feature V65",
+  "kind": "anonymous"
+ },
+ "V66": {
+  "name": "Anonymous Vesta feature V66",
+  "kind": "anonymous"
+ },
+ "V67": {
+  "name": "Anonymous Vesta feature V67",
+  "kind": "anonymous"
+ },
+ "V68": {
+  "name": "Anonymous Vesta feature V68",
+  "kind": "anonymous"
+ },
+ "V69": {
+  "name": "Anonymous Vesta feature V69",
+  "kind": "anonymous"
+ },
+ "V70": {
+  "name": "Anonymous Vesta feature V70",
+  "kind": "anonymous"
+ },
+ "V71": {
+  "name": "Anonymous Vesta feature V71",
+  "kind": "anonymous"
+ },
+ "V72": {
+  "name": "Anonymous Vesta feature V72",
+  "kind": "anonymous"
+ },
+ "V73": {
+  "name": "Anonymous Vesta feature V73",
+  "kind": "anonymous"
+ },
+ "V74": {
+  "name": "Anonymous Vesta feature V74",
+  "kind": "anonymous"
+ },
+ "V75": {
+  "name": "Anonymous Vesta feature V75",
+  "kind": "anonymous"
+ },
+ "V76": {
+  "name": "Anonymous Vesta feature V76",
+  "kind": "anonymous"
+ },
+ "V77": {
+  "name": "Anonymous Vesta feature V77",
+  "kind": "anonymous"
+ },
+ "V78": {
+  "name": "Anonymous Vesta feature V78",
+  "kind": "anonymous"
+ },
+ "V79": {
+  "name": "Anonymous Vesta feature V79",
+  "kind": "anonymous"
+ },
+ "V80": {
+  "name": "Anonymous Vesta feature V80",
+  "kind": "anonymous"
+ },
+ "V81": {
+  "name": "Anonymous Vesta feature V81",
+  "kind": "anonymous"
+ },
+ "V82": {
+  "name": "Anonymous Vesta feature V82",
+  "kind": "anonymous"
+ },
+ "V83": {
+  "name": "Anonymous Vesta feature V83",
+  "kind": "anonymous"
+ },
+ "V84": {
+  "name": "Anonymous Vesta feature V84",
+  "kind": "anonymous"
+ },
+ "V85": {
+  "name": "Anonymous Vesta feature V85",
+  "kind": "anonymous"
+ },
+ "V86": {
+  "name": "Anonymous Vesta feature V86",
+  "kind": "anonymous"
+ },
+ "V87": {
+  "name": "Anonymous Vesta feature V87",
+  "kind": "anonymous"
+ },
+ "V88": {
+  "name": "Anonymous Vesta feature V88",
+  "kind": "anonymous"
+ },
+ "V89": {
+  "name": "Anonymous Vesta feature V89",
+  "kind": "anonymous"
+ },
+ "V90": {
+  "name": "Anonymous Vesta feature V90",
+  "kind": "anonymous"
+ },
+ "V91": {
+  "name": "Anonymous Vesta feature V91",
+  "kind": "anonymous"
+ },
+ "V92": {
+  "name": "Anonymous Vesta feature V92",
+  "kind": "anonymous"
+ },
+ "V93": {
+  "name": "Anonymous Vesta feature V93",
+  "kind": "anonymous"
+ },
+ "V94": {
+  "name": "Anonymous Vesta feature V94",
+  "kind": "anonymous"
+ },
+ "V95": {
+  "name": "Anonymous Vesta feature V95",
+  "kind": "anonymous"
+ },
+ "V96": {
+  "name": "Anonymous Vesta feature V96",
+  "kind": "anonymous"
+ },
+ "V97": {
+  "name": "Anonymous Vesta feature V97",
+  "kind": "anonymous"
+ },
+ "V98": {
+  "name": "Anonymous Vesta feature V98",
+  "kind": "anonymous"
+ },
+ "V99": {
+  "name": "Anonymous Vesta feature V99",
+  "kind": "anonymous"
+ },
+ "V100": {
+  "name": "Anonymous Vesta feature V100",
+  "kind": "anonymous"
+ },
+ "V101": {
+  "name": "Anonymous Vesta feature V101",
+  "kind": "anonymous"
+ },
+ "V102": {
+  "name": "Anonymous Vesta feature V102",
+  "kind": "anonymous"
+ },
+ "V103": {
+  "name": "Anonymous Vesta feature V103",
+  "kind": "anonymous"
+ },
+ "V104": {
+  "name": "Anonymous Vesta feature V104",
+  "kind": "anonymous"
+ },
+ "V105": {
+  "name": "Anonymous Vesta feature V105",
+  "kind": "anonymous"
+ },
+ "V106": {
+  "name": "Anonymous Vesta feature V106",
+  "kind": "anonymous"
+ },
+ "V107": {
+  "name": "Anonymous Vesta feature V107",
+  "kind": "anonymous"
+ },
+ "V108": {
+  "name": "Anonymous Vesta feature V108",
+  "kind": "anonymous"
+ },
+ "V109": {
+  "name": "Anonymous Vesta feature V109",
+  "kind": "anonymous"
+ },
+ "V110": {
+  "name": "Anonymous Vesta feature V110",
+  "kind": "anonymous"
+ },
+ "V111": {
+  "name": "Anonymous Vesta feature V111",
+  "kind": "anonymous"
+ },
+ "V112": {
+  "name": "Anonymous Vesta feature V112",
+  "kind": "anonymous"
+ },
+ "V113": {
+  "name": "Anonymous Vesta feature V113",
+  "kind": "anonymous"
+ },
+ "V114": {
+  "name": "Anonymous Vesta feature V114",
+  "kind": "anonymous"
+ },
+ "V115": {
+  "name": "Anonymous Vesta feature V115",
+  "kind": "anonymous"
+ },
+ "V116": {
+  "name": "Anonymous Vesta feature V116",
+  "kind": "anonymous"
+ },
+ "V117": {
+  "name": "Anonymous Vesta feature V117",
+  "kind": "anonymous"
+ },
+ "V118": {
+  "name": "Anonymous Vesta feature V118",
+  "kind": "anonymous"
+ },
+ "V119": {
+  "name": "Anonymous Vesta feature V119",
+  "kind": "anonymous"
+ },
+ "V120": {
+  "name": "Anonymous Vesta feature V120",
+  "kind": "anonymous"
+ },
+ "V121": {
+  "name": "Anonymous Vesta feature V121",
+  "kind": "anonymous"
+ },
+ "V122": {
+  "name": "Anonymous Vesta feature V122",
+  "kind": "anonymous"
+ },
+ "V123": {
+  "name": "Anonymous Vesta feature V123",
+  "kind": "anonymous"
+ },
+ "V124": {
+  "name": "Anonymous Vesta feature V124",
+  "kind": "anonymous"
+ },
+ "V125": {
+  "name": "Anonymous Vesta feature V125",
+  "kind": "anonymous"
+ },
+ "V126": {
+  "name": "Anonymous Vesta feature V126",
+  "kind": "anonymous"
+ },
+ "V127": {
+  "name": "Anonymous Vesta feature V127",
+  "kind": "anonymous"
+ },
+ "V128": {
+  "name": "Anonymous Vesta feature V128",
+  "kind": "anonymous"
+ },
+ "V129": {
+  "name": "Anonymous Vesta feature V129",
+  "kind": "anonymous"
+ },
+ "V130": {
+  "name": "Anonymous Vesta feature V130",
+  "kind": "anonymous"
+ },
+ "V131": {
+  "name": "Anonymous Vesta feature V131",
+  "kind": "anonymous"
+ },
+ "V132": {
+  "name": "Anonymous Vesta feature V132",
+  "kind": "anonymous"
+ },
+ "V133": {
+  "name": "Anonymous Vesta feature V133",
+  "kind": "anonymous"
+ },
+ "V134": {
+  "name": "Anonymous Vesta feature V134",
+  "kind": "anonymous"
+ },
+ "V135": {
+  "name": "Anonymous Vesta feature V135",
+  "kind": "anonymous"
+ },
+ "V136": {
+  "name": "Anonymous Vesta feature V136",
+  "kind": "anonymous"
+ },
+ "V137": {
+  "name": "Anonymous Vesta feature V137",
+  "kind": "anonymous"
+ },
+ "V138": {
+  "name": "Anonymous Vesta feature V138",
+  "kind": "anonymous"
+ },
+ "V139": {
+  "name": "Anonymous Vesta feature V139",
+  "kind": "anonymous"
+ },
+ "V140": {
+  "name": "Anonymous Vesta feature V140",
+  "kind": "anonymous"
+ },
+ "V141": {
+  "name": "Anonymous Vesta feature V141",
+  "kind": "anonymous"
+ },
+ "V142": {
+  "name": "Anonymous Vesta feature V142",
+  "kind": "anonymous"
+ },
+ "V143": {
+  "name": "Anonymous Vesta feature V143",
+  "kind": "anonymous"
+ },
+ "V144": {
+  "name": "Anonymous Vesta feature V144",
+  "kind": "anonymous"
+ },
+ "V145": {
+  "name": "Anonymous Vesta feature V145",
+  "kind": "anonymous"
+ },
+ "V146": {
+  "name": "Anonymous Vesta feature V146",
+  "kind": "anonymous"
+ },
+ "V147": {
+  "name": "Anonymous Vesta feature V147",
+  "kind": "anonymous"
+ },
+ "V148": {
+  "name": "Anonymous Vesta feature V148",
+  "kind": "anonymous"
+ },
+ "V149": {
+  "name": "Anonymous Vesta feature V149",
+  "kind": "anonymous"
+ },
+ "V150": {
+  "name": "Anonymous Vesta feature V150",
+  "kind": "anonymous"
+ },
+ "V151": {
+  "name": "Anonymous Vesta feature V151",
+  "kind": "anonymous"
+ },
+ "V152": {
+  "name": "Anonymous Vesta feature V152",
+  "kind": "anonymous"
+ },
+ "V153": {
+  "name": "Anonymous Vesta feature V153",
+  "kind": "anonymous"
+ },
+ "V154": {
+  "name": "Anonymous Vesta feature V154",
+  "kind": "anonymous"
+ },
+ "V155": {
+  "name": "Anonymous Vesta feature V155",
+  "kind": "anonymous"
+ },
+ "V156": {
+  "name": "Anonymous Vesta feature V156",
+  "kind": "anonymous"
+ },
+ "V157": {
+  "name": "Anonymous Vesta feature V157",
+  "kind": "anonymous"
+ },
+ "V158": {
+  "name": "Anonymous Vesta feature V158",
+  "kind": "anonymous"
+ },
+ "V159": {
+  "name": "Anonymous Vesta feature V159",
+  "kind": "anonymous"
+ },
+ "V160": {
+  "name": "Anonymous Vesta feature V160",
+  "kind": "anonymous"
+ },
+ "V161": {
+  "name": "Anonymous Vesta feature V161",
+  "kind": "anonymous"
+ },
+ "V162": {
+  "name": "Anonymous Vesta feature V162",
+  "kind": "anonymous"
+ },
+ "V163": {
+  "name": "Anonymous Vesta feature V163",
+  "kind": "anonymous"
+ },
+ "V164": {
+  "name": "Anonymous Vesta feature V164",
+  "kind": "anonymous"
+ },
+ "V165": {
+  "name": "Anonymous Vesta feature V165",
+  "kind": "anonymous"
+ },
+ "V166": {
+  "name": "Anonymous Vesta feature V166",
+  "kind": "anonymous"
+ },
+ "V167": {
+  "name": "Anonymous Vesta feature V167",
+  "kind": "anonymous"
+ },
+ "V168": {
+  "name": "Anonymous Vesta feature V168",
+  "kind": "anonymous"
+ },
+ "V169": {
+  "name": "Anonymous Vesta feature V169",
+  "kind": "anonymous"
+ },
+ "V170": {
+  "name": "Anonymous Vesta feature V170",
+  "kind": "anonymous"
+ },
+ "V171": {
+  "name": "Anonymous Vesta feature V171",
+  "kind": "anonymous"
+ },
+ "V172": {
+  "name": "Anonymous Vesta feature V172",
+  "kind": "anonymous"
+ },
+ "V173": {
+  "name": "Anonymous Vesta feature V173",
+  "kind": "anonymous"
+ },
+ "V174": {
+  "name": "Anonymous Vesta feature V174",
+  "kind": "anonymous"
+ },
+ "V175": {
+  "name": "Anonymous Vesta feature V175",
+  "kind": "anonymous"
+ },
+ "V176": {
+  "name": "Anonymous Vesta feature V176",
+  "kind": "anonymous"
+ },
+ "V177": {
+  "name": "Anonymous Vesta feature V177",
+  "kind": "anonymous"
+ },
+ "V178": {
+  "name": "Anonymous Vesta feature V178",
+  "kind": "anonymous"
+ },
+ "V179": {
+  "name": "Anonymous Vesta feature V179",
+  "kind": "anonymous"
+ },
+ "V180": {
+  "name": "Anonymous Vesta feature V180",
+  "kind": "anonymous"
+ },
+ "V181": {
+  "name": "Anonymous Vesta feature V181",
+  "kind": "anonymous"
+ },
+ "V182": {
+  "name": "Anonymous Vesta feature V182",
+  "kind": "anonymous"
+ },
+ "V183": {
+  "name": "Anonymous Vesta feature V183",
+  "kind": "anonymous"
+ },
+ "V184": {
+  "name": "Anonymous Vesta feature V184",
+  "kind": "anonymous"
+ },
+ "V185": {
+  "name": "Anonymous Vesta feature V185",
+  "kind": "anonymous"
+ },
+ "V186": {
+  "name": "Anonymous Vesta feature V186",
+  "kind": "anonymous"
+ },
+ "V187": {
+  "name": "Anonymous Vesta feature V187",
+  "kind": "anonymous"
+ },
+ "V188": {
+  "name": "Anonymous Vesta feature V188",
+  "kind": "anonymous"
+ },
+ "V189": {
+  "name": "Anonymous Vesta feature V189",
+  "kind": "anonymous"
+ },
+ "V190": {
+  "name": "Anonymous Vesta feature V190",
+  "kind": "anonymous"
+ },
+ "V191": {
+  "name": "Anonymous Vesta feature V191",
+  "kind": "anonymous"
+ },
+ "V192": {
+  "name": "Anonymous Vesta feature V192",
+  "kind": "anonymous"
+ },
+ "V193": {
+  "name": "Anonymous Vesta feature V193",
+  "kind": "anonymous"
+ },
+ "V194": {
+  "name": "Anonymous Vesta feature V194",
+  "kind": "anonymous"
+ },
+ "V195": {
+  "name": "Anonymous Vesta feature V195",
+  "kind": "anonymous"
+ },
+ "V196": {
+  "name": "Anonymous Vesta feature V196",
+  "kind": "anonymous"
+ },
+ "V197": {
+  "name": "Anonymous Vesta feature V197",
+  "kind": "anonymous"
+ },
+ "V198": {
+  "name": "Anonymous Vesta feature V198",
+  "kind": "anonymous"
+ },
+ "V199": {
+  "name": "Anonymous Vesta feature V199",
+  "kind": "anonymous"
+ },
+ "V200": {
+  "name": "Anonymous Vesta feature V200",
+  "kind": "anonymous"
+ },
+ "V201": {
+  "name": "Anonymous Vesta feature V201",
+  "kind": "anonymous"
+ },
+ "V202": {
+  "name": "Anonymous Vesta feature V202",
+  "kind": "anonymous"
+ },
+ "V203": {
+  "name": "Anonymous Vesta feature V203",
+  "kind": "anonymous"
+ },
+ "V204": {
+  "name": "Anonymous Vesta feature V204",
+  "kind": "anonymous"
+ },
+ "V205": {
+  "name": "Anonymous Vesta feature V205",
+  "kind": "anonymous"
+ },
+ "V206": {
+  "name": "Anonymous Vesta feature V206",
+  "kind": "anonymous"
+ },
+ "V207": {
+  "name": "Anonymous Vesta feature V207",
+  "kind": "anonymous"
+ },
+ "V208": {
+  "name": "Anonymous Vesta feature V208",
+  "kind": "anonymous"
+ },
+ "V209": {
+  "name": "Anonymous Vesta feature V209",
+  "kind": "anonymous"
+ },
+ "V210": {
+  "name": "Anonymous Vesta feature V210",
+  "kind": "anonymous"
+ },
+ "V211": {
+  "name": "Anonymous Vesta feature V211",
+  "kind": "anonymous"
+ },
+ "V212": {
+  "name": "Anonymous Vesta feature V212",
+  "kind": "anonymous"
+ },
+ "V213": {
+  "name": "Anonymous Vesta feature V213",
+  "kind": "anonymous"
+ },
+ "V214": {
+  "name": "Anonymous Vesta feature V214",
+  "kind": "anonymous"
+ },
+ "V215": {
+  "name": "Anonymous Vesta feature V215",
+  "kind": "anonymous"
+ },
+ "V216": {
+  "name": "Anonymous Vesta feature V216",
+  "kind": "anonymous"
+ },
+ "V217": {
+  "name": "Anonymous Vesta feature V217",
+  "kind": "anonymous"
+ },
+ "V218": {
+  "name": "Anonymous Vesta feature V218",
+  "kind": "anonymous"
+ },
+ "V219": {
+  "name": "Anonymous Vesta feature V219",
+  "kind": "anonymous"
+ },
+ "V220": {
+  "name": "Anonymous Vesta feature V220",
+  "kind": "anonymous"
+ },
+ "V221": {
+  "name": "Anonymous Vesta feature V221",
+  "kind": "anonymous"
+ },
+ "V222": {
+  "name": "Anonymous Vesta feature V222",
+  "kind": "anonymous"
+ },
+ "V223": {
+  "name": "Anonymous Vesta feature V223",
+  "kind": "anonymous"
+ },
+ "V224": {
+  "name": "Anonymous Vesta feature V224",
+  "kind": "anonymous"
+ },
+ "V225": {
+  "name": "Anonymous Vesta feature V225",
+  "kind": "anonymous"
+ },
+ "V226": {
+  "name": "Anonymous Vesta feature V226",
+  "kind": "anonymous"
+ },
+ "V227": {
+  "name": "Anonymous Vesta feature V227",
+  "kind": "anonymous"
+ },
+ "V228": {
+  "name": "Anonymous Vesta feature V228",
+  "kind": "anonymous"
+ },
+ "V229": {
+  "name": "Anonymous Vesta feature V229",
+  "kind": "anonymous"
+ },
+ "V230": {
+  "name": "Anonymous Vesta feature V230",
+  "kind": "anonymous"
+ },
+ "V231": {
+  "name": "Anonymous Vesta feature V231",
+  "kind": "anonymous"
+ },
+ "V232": {
+  "name": "Anonymous Vesta feature V232",
+  "kind": "anonymous"
+ },
+ "V233": {
+  "name": "Anonymous Vesta feature V233",
+  "kind": "anonymous"
+ },
+ "V234": {
+  "name": "Anonymous Vesta feature V234",
+  "kind": "anonymous"
+ },
+ "V235": {
+  "name": "Anonymous Vesta feature V235",
+  "kind": "anonymous"
+ },
+ "V236": {
+  "name": "Anonymous Vesta feature V236",
+  "kind": "anonymous"
+ },
+ "V237": {
+  "name": "Anonymous Vesta feature V237",
+  "kind": "anonymous"
+ },
+ "V238": {
+  "name": "Anonymous Vesta feature V238",
+  "kind": "anonymous"
+ },
+ "V239": {
+  "name": "Anonymous Vesta feature V239",
+  "kind": "anonymous"
+ },
+ "V240": {
+  "name": "Anonymous Vesta feature V240",
+  "kind": "anonymous"
+ },
+ "V241": {
+  "name": "Anonymous Vesta feature V241",
+  "kind": "anonymous"
+ },
+ "V242": {
+  "name": "Anonymous Vesta feature V242",
+  "kind": "anonymous"
+ },
+ "V243": {
+  "name": "Anonymous Vesta feature V243",
+  "kind": "anonymous"
+ },
+ "V244": {
+  "name": "Anonymous Vesta feature V244",
+  "kind": "anonymous"
+ },
+ "V245": {
+  "name": "Anonymous Vesta feature V245",
+  "kind": "anonymous"
+ },
+ "V246": {
+  "name": "Anonymous Vesta feature V246",
+  "kind": "anonymous"
+ },
+ "V247": {
+  "name": "Anonymous Vesta feature V247",
+  "kind": "anonymous"
+ },
+ "V248": {
+  "name": "Anonymous Vesta feature V248",
+  "kind": "anonymous"
+ },
+ "V249": {
+  "name": "Anonymous Vesta feature V249",
+  "kind": "anonymous"
+ },
+ "V250": {
+  "name": "Anonymous Vesta feature V250",
+  "kind": "anonymous"
+ },
+ "V251": {
+  "name": "Anonymous Vesta feature V251",
+  "kind": "anonymous"
+ },
+ "V252": {
+  "name": "Anonymous Vesta feature V252",
+  "kind": "anonymous"
+ },
+ "V253": {
+  "name": "Anonymous Vesta feature V253",
+  "kind": "anonymous"
+ },
+ "V254": {
+  "name": "Anonymous Vesta feature V254",
+  "kind": "anonymous"
+ },
+ "V255": {
+  "name": "Anonymous Vesta feature V255",
+  "kind": "anonymous"
+ },
+ "V256": {
+  "name": "Anonymous Vesta feature V256",
+  "kind": "anonymous"
+ },
+ "V257": {
+  "name": "Anonymous Vesta feature V257",
+  "kind": "anonymous"
+ },
+ "V258": {
+  "name": "Anonymous Vesta feature V258",
+  "kind": "anonymous"
+ },
+ "V259": {
+  "name": "Anonymous Vesta feature V259",
+  "kind": "anonymous"
+ },
+ "V260": {
+  "name": "Anonymous Vesta feature V260",
+  "kind": "anonymous"
+ },
+ "V261": {
+  "name": "Anonymous Vesta feature V261",
+  "kind": "anonymous"
+ },
+ "V262": {
+  "name": "Anonymous Vesta feature V262",
+  "kind": "anonymous"
+ },
+ "V263": {
+  "name": "Anonymous Vesta feature V263",
+  "kind": "anonymous"
+ },
+ "V264": {
+  "name": "Anonymous Vesta feature V264",
+  "kind": "anonymous"
+ },
+ "V265": {
+  "name": "Anonymous Vesta feature V265",
+  "kind": "anonymous"
+ },
+ "V266": {
+  "name": "Anonymous Vesta feature V266",
+  "kind": "anonymous"
+ },
+ "V267": {
+  "name": "Anonymous Vesta feature V267",
+  "kind": "anonymous"
+ },
+ "V268": {
+  "name": "Anonymous Vesta feature V268",
+  "kind": "anonymous"
+ },
+ "V269": {
+  "name": "Anonymous Vesta feature V269",
+  "kind": "anonymous"
+ },
+ "V270": {
+  "name": "Anonymous Vesta feature V270",
+  "kind": "anonymous"
+ },
+ "V271": {
+  "name": "Anonymous Vesta feature V271",
+  "kind": "anonymous"
+ },
+ "V272": {
+  "name": "Anonymous Vesta feature V272",
+  "kind": "anonymous"
+ },
+ "V273": {
+  "name": "Anonymous Vesta feature V273",
+  "kind": "anonymous"
+ },
+ "V274": {
+  "name": "Anonymous Vesta feature V274",
+  "kind": "anonymous"
+ },
+ "V275": {
+  "name": "Anonymous Vesta feature V275",
+  "kind": "anonymous"
+ },
+ "V276": {
+  "name": "Anonymous Vesta feature V276",
+  "kind": "anonymous"
+ },
+ "V277": {
+  "name": "Anonymous Vesta feature V277",
+  "kind": "anonymous"
+ },
+ "V278": {
+  "name": "Anonymous Vesta feature V278",
+  "kind": "anonymous"
+ },
+ "V279": {
+  "name": "Anonymous Vesta feature V279",
+  "kind": "anonymous"
+ },
+ "V280": {
+  "name": "Anonymous Vesta feature V280",
+  "kind": "anonymous"
+ },
+ "V281": {
+  "name": "Anonymous Vesta feature V281",
+  "kind": "anonymous"
+ },
+ "V282": {
+  "name": "Anonymous Vesta feature V282",
+  "kind": "anonymous"
+ },
+ "V283": {
+  "name": "Anonymous Vesta feature V283",
+  "kind": "anonymous"
+ },
+ "V284": {
+  "name": "Anonymous Vesta feature V284",
+  "kind": "anonymous"
+ },
+ "V285": {
+  "name": "Anonymous Vesta feature V285",
+  "kind": "anonymous"
+ },
+ "V286": {
+  "name": "Anonymous Vesta feature V286",
+  "kind": "anonymous"
+ },
+ "V287": {
+  "name": "Anonymous Vesta feature V287",
+  "kind": "anonymous"
+ },
+ "V288": {
+  "name": "Anonymous Vesta feature V288",
+  "kind": "anonymous"
+ },
+ "V289": {
+  "name": "Anonymous Vesta feature V289",
+  "kind": "anonymous"
+ },
+ "V290": {
+  "name": "Anonymous Vesta feature V290",
+  "kind": "anonymous"
+ },
+ "V291": {
+  "name": "Anonymous Vesta feature V291",
+  "kind": "anonymous"
+ },
+ "V292": {
+  "name": "Anonymous Vesta feature V292",
+  "kind": "anonymous"
+ },
+ "V293": {
+  "name": "Anonymous Vesta feature V293",
+  "kind": "anonymous"
+ },
+ "V294": {
+  "name": "Anonymous Vesta feature V294",
+  "kind": "anonymous"
+ },
+ "V295": {
+  "name": "Anonymous Vesta feature V295",
+  "kind": "anonymous"
+ },
+ "V296": {
+  "name": "Anonymous Vesta feature V296",
+  "kind": "anonymous"
+ },
+ "V297": {
+  "name": "Anonymous Vesta feature V297",
+  "kind": "anonymous"
+ },
+ "V298": {
+  "name": "Anonymous Vesta feature V298",
+  "kind": "anonymous"
+ },
+ "V299": {
+  "name": "Anonymous Vesta feature V299",
+  "kind": "anonymous"
+ },
+ "V300": {
+  "name": "Anonymous Vesta feature V300",
+  "kind": "anonymous"
+ },
+ "V301": {
+  "name": "Anonymous Vesta feature V301",
+  "kind": "anonymous"
+ },
+ "V302": {
+  "name": "Anonymous Vesta feature V302",
+  "kind": "anonymous"
+ },
+ "V303": {
+  "name": "Anonymous Vesta feature V303",
+  "kind": "anonymous"
+ },
+ "V304": {
+  "name": "Anonymous Vesta feature V304",
+  "kind": "anonymous"
+ },
+ "V305": {
+  "name": "Anonymous Vesta feature V305",
+  "kind": "anonymous"
+ },
+ "V306": {
+  "name": "Anonymous Vesta feature V306",
+  "kind": "anonymous"
+ },
+ "V307": {
+  "name": "Anonymous Vesta feature V307",
+  "kind": "anonymous"
+ },
+ "V308": {
+  "name": "Anonymous Vesta feature V308",
+  "kind": "anonymous"
+ },
+ "V309": {
+  "name": "Anonymous Vesta feature V309",
+  "kind": "anonymous"
+ },
+ "V310": {
+  "name": "Anonymous Vesta feature V310",
+  "kind": "anonymous"
+ },
+ "V311": {
+  "name": "Anonymous Vesta feature V311",
+  "kind": "anonymous"
+ },
+ "V312": {
+  "name": "Anonymous Vesta feature V312",
+  "kind": "anonymous"
+ },
+ "V313": {
+  "name": "Anonymous Vesta feature V313",
+  "kind": "anonymous"
+ },
+ "V314": {
+  "name": "Anonymous Vesta feature V314",
+  "kind": "anonymous"
+ },
+ "V315": {
+  "name": "Anonymous Vesta feature V315",
+  "kind": "anonymous"
+ },
+ "V316": {
+  "name": "Anonymous Vesta feature V316",
+  "kind": "anonymous"
+ },
+ "V317": {
+  "name": "Anonymous Vesta feature V317",
+  "kind": "anonymous"
+ },
+ "V318": {
+  "name": "Anonymous Vesta feature V318",
+  "kind": "anonymous"
+ },
+ "V319": {
+  "name": "Anonymous Vesta feature V319",
+  "kind": "anonymous"
+ },
+ "V320": {
+  "name": "Anonymous Vesta feature V320",
+  "kind": "anonymous"
+ },
+ "V321": {
+  "name": "Anonymous Vesta feature V321",
+  "kind": "anonymous"
+ },
+ "V322": {
+  "name": "Anonymous Vesta feature V322",
+  "kind": "anonymous"
+ },
+ "V323": {
+  "name": "Anonymous Vesta feature V323",
+  "kind": "anonymous"
+ },
+ "V324": {
+  "name": "Anonymous Vesta feature V324",
+  "kind": "anonymous"
+ },
+ "V325": {
+  "name": "Anonymous Vesta feature V325",
+  "kind": "anonymous"
+ },
+ "V326": {
+  "name": "Anonymous Vesta feature V326",
+  "kind": "anonymous"
+ },
+ "V327": {
+  "name": "Anonymous Vesta feature V327",
+  "kind": "anonymous"
+ },
+ "V328": {
+  "name": "Anonymous Vesta feature V328",
+  "kind": "anonymous"
+ },
+ "V329": {
+  "name": "Anonymous Vesta feature V329",
+  "kind": "anonymous"
+ },
+ "V330": {
+  "name": "Anonymous Vesta feature V330",
+  "kind": "anonymous"
+ },
+ "V331": {
+  "name": "Anonymous Vesta feature V331",
+  "kind": "anonymous"
+ },
+ "V332": {
+  "name": "Anonymous Vesta feature V332",
+  "kind": "anonymous"
+ },
+ "V333": {
+  "name": "Anonymous Vesta feature V333",
+  "kind": "anonymous"
+ },
+ "V334": {
+  "name": "Anonymous Vesta feature V334",
+  "kind": "anonymous"
+ },
+ "V335": {
+  "name": "Anonymous Vesta feature V335",
+  "kind": "anonymous"
+ },
+ "V336": {
+  "name": "Anonymous Vesta feature V336",
+  "kind": "anonymous"
+ },
+ "V337": {
+  "name": "Anonymous Vesta feature V337",
+  "kind": "anonymous"
+ },
+ "V338": {
+  "name": "Anonymous Vesta feature V338",
+  "kind": "anonymous"
+ },
+ "V339": {
+  "name": "Anonymous Vesta feature V339",
+  "kind": "anonymous"
+ },
+ "id_01": {
+  "name": "Identity field id_01",
+  "kind": "anonymous"
+ },
+ "id_02": {
+  "name": "Identity field id_02",
+  "kind": "anonymous"
+ },
+ "id_03": {
+  "name": "Identity field id_03",
+  "kind": "anonymous"
+ },
+ "id_04": {
+  "name": "Identity field id_04",
+  "kind": "anonymous"
+ },
+ "id_05": {
+  "name": "Identity field id_05",
+  "kind": "anonymous"
+ },
+ "id_06": {
+  "name": "Identity field id_06",
+  "kind": "anonymous"
+ },
+ "id_07": {
+  "name": "Identity field id_07",
+  "kind": "anonymous"
+ },
+ "id_08": {
+  "name": "Identity field id_08",
+  "kind": "anonymous"
+ },
+ "id_09": {
+  "name": "Identity field id_09",
+  "kind": "anonymous"
+ },
+ "id_10": {
+  "name": "Identity field id_10",
+  "kind": "anonymous"
+ },
+ "id_11": {
+  "name": "Identity field id_11",
+  "kind": "anonymous"
+ },
+ "id_12": {
+  "name": "Identity field id_12",
+  "kind": "anonymous"
+ },
+ "id_13": {
+  "name": "Identity field id_13",
+  "kind": "anonymous"
+ },
+ "id_14": {
+  "name": "Identity field id_14",
+  "kind": "anonymous"
+ },
+ "id_15": {
+  "name": "Identity field id_15",
+  "kind": "anonymous"
+ },
+ "id_16": {
+  "name": "Identity field id_16",
+  "kind": "anonymous"
+ },
+ "id_17": {
+  "name": "Identity field id_17",
+  "kind": "anonymous"
+ },
+ "id_18": {
+  "name": "Identity field id_18",
+  "kind": "anonymous"
+ },
+ "id_19": {
+  "name": "Identity field id_19",
+  "kind": "anonymous"
+ },
+ "id_20": {
+  "name": "Identity field id_20",
+  "kind": "anonymous"
+ },
+ "id_21": {
+  "name": "Identity field id_21",
+  "kind": "anonymous"
+ },
+ "id_22": {
+  "name": "Identity field id_22",
+  "kind": "anonymous"
+ },
+ "id_23": {
+  "name": "Identity field id_23",
+  "kind": "anonymous"
+ },
+ "id_24": {
+  "name": "Identity field id_24",
+  "kind": "anonymous"
+ },
+ "id_25": {
+  "name": "Identity field id_25",
+  "kind": "anonymous"
+ },
+ "id_26": {
+  "name": "Identity field id_26",
+  "kind": "anonymous"
+ },
+ "id_27": {
+  "name": "Identity field id_27",
+  "kind": "anonymous"
+ },
+ "id_28": {
+  "name": "Identity field id_28",
+  "kind": "anonymous"
+ },
+ "id_29": {
+  "name": "Identity field id_29",
+  "kind": "anonymous"
+ },
+ "id_30": {
+  "name": "Operating system",
+  "kind": "readable"
+ },
+ "id_31": {
+  "name": "Browser",
+  "kind": "readable"
+ },
+ "id_32": {
+  "name": "Identity field id_32",
+  "kind": "anonymous"
+ },
+ "id_33": {
+  "name": "Screen resolution",
+  "kind": "readable"
+ },
+ "id_34": {
+  "name": "Identity field id_34",
+  "kind": "anonymous"
+ },
+ "id_35": {
+  "name": "Identity field id_35",
+  "kind": "anonymous"
+ },
+ "id_36": {
+  "name": "Identity field id_36",
+  "kind": "anonymous"
+ },
+ "id_37": {
+  "name": "Identity field id_37",
+  "kind": "anonymous"
+ },
+ "id_38": {
+  "name": "Identity field id_38",
+  "kind": "anonymous"
+ },
+ "DeviceType": {
+  "name": "Device type",
+  "kind": "readable"
+ },
+ "DeviceInfo": {
+  "name": "Device",
+  "kind": "readable"
+ },
+ "has_identity": {
+  "name": "Has an identity record",
+  "kind": "readable"
+ },
+ "hour": {
+  "name": "Hour of day",
+  "kind": "readable"
+ },
+ "card_txn_count_past": {
+  "name": "Card's earlier transaction count",
+  "kind": "readable"
+ },
+ "card_time_since_prev": {
+  "name": "Seconds since the card's previous transaction",
+  "kind": "readable"
+ },
+ "card_amt_mean_past": {
+  "name": "Card's average earlier amount",
+  "kind": "readable"
+ },
+ "card_amt_ratio": {
+  "name": "Amount compared with the card's usual amount",
+  "kind": "readable"
+ },
+ "card_txn_1h": {
+  "name": "Card transactions in the last hour",
+  "kind": "readable"
+ },
+ "card_txn_24h": {
+  "name": "Card transactions in the last 24 hours",
+  "kind": "readable"
+ },
+ "card_new_email": {
+  "name": "New email address for this card",
+  "kind": "readable"
+ },
+ "card_new_device": {
+  "name": "New device for this card",
+  "kind": "readable"
+ }
+}

@@ -1,0 +1,14 @@
+feature,meaning
+has_identity,"1 if the transaction has an identity record, else 0"
+day,Day number since the start of the data
+hour,Approximate hour of day (0-23)
+card_id,Card proxy ID built from card1 and addr1
+card_txn_count_past,Number of earlier transactions on this card
+card_time_since_prev,Seconds since this card's previous transaction
+card_amt_mean_past,Average amount of this card's earlier transactions
+card_amt_ratio,Current amount divided by the card's usual amount
+card_txn_1h,Earlier transactions on this card in the last hour
+card_txn_24h,Earlier transactions on this card in the last 24 hours
+card_new_email,1 if this card is seen with a new email domain
+card_new_device,1 if this card is seen with a new device
+split,"train, valid or test, based on time"

@@ -1,0 +1,17 @@
+area,test,expected,actual,result,ms
+API,GET /health,200,200,PASS,230
+Functional,predict a flagged transaction 3572125,"200, flagged=True, score 0 to 1","200, flagged=True, score=0.9744",PASS,905
+Functional,predict a not-flagged transaction 3518831,"200, flagged=False","200, flagged=False, score=0.0",PASS,351
+Functional,explain returns reasons,"200 with raising, lowering, anonymous","200, keys=anonymous,facts,flagged,fraud_score,lowering,raising,transaction_id",PASS,490
+Functional,report has the right format,Summary / Why / Suggested action / Anonymous signals,200,PASS,41222
+Functional,report passes the grounding check,passed=True,passed=True [],PASS,41222
+Functional,"alerts are sorted, highest first, and respect the limit","5 rows, descending",5 rows,PASS,452
+Functional,metrics lists the models,200 with models,200,PASS,196
+API,unknown transaction id,4xx,404,PASS,47
+API,empty body,4xx,404,PASS,28
+API,"id is text, not a number",4xx,404,PASS,26
+API,body is not valid JSON,4xx,422,PASS,36
+API,wrong method on /health,405,405,PASS,32
+Performance,POST /predict,timings,"n=20, median=182 ms, p95=806 ms, max=806 ms",PASS,182
+Performance,POST /explain,timings,"n=20, median=228 ms, p95=2205 ms, max=2205 ms",PASS,228
+Performance,"POST /report (new reports, includes Ollama)",timings,"n=5, median=7972 ms, p95=8290 ms, max=8290 ms",PASS,7972
